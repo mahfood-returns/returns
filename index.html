@@ -598,5 +598,6 @@ function cFill(){const c=cfgGet();if(c){$('c_url').value=c.url;$('c_code').value
 $('c_on').onclick=cActivate;$('c_off').onclick=cOff;cFill();
 dash();lists();setSt(false);initServer();
 </script>
+<script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
 </body>
 </html>
